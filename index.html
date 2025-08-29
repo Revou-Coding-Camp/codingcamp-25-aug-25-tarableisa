@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-circle">
+                    <img src="https://lipsum.app/random/1600x900" alt="Profile Photo" class="profile-photo">
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#profile" class="nav-link">Our Profile</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#message" class="nav-link">Message Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="container">
+            <h1 id="welcome-message">Hi, Welcome To Website</h1>
+            <p>Ini adalah website latihan pertama</p>
+        </div>
+    </section>
+
+    <!-- My Profile Section -->
+    <section id="profile" class="section">
+        <div class="container">
+            <h2>My Profile</h2>
+            
+            <!-- Photo Banner -->
+            <div class="photo-banner">
+                <img src="https://lipsum.app/id/24/1600x900" alt="Banner Photo" class="banner-image">
+                <div class="banner-content">
+                    <h3>Welcome to My Portfolio</h3>
+                    <h4>Tara Bleisa Ayomi</h4>
+                    <p>Passionate Informatics Student & Web Developer</p>
+                </div>
+            </div>
+
+            <!-- About Me -->
+            <div class="about-section">
+                <h3>About Me</h3>
+                <p>I am an Informatics student at UPN "Veteran" Yogyakarta with a strong passion for technology and continuous learning. I am highly motivated to explore new knowledge, adapt quickly to different environments, and embrace challenges as opportunities for growth.</p>
+                <p>I have skills and experience in developing websites and applications, both front-end and back-end, and I am eager to keep improving my technical and problem-solving abilities. My goal is to contribute to innovative projects and create impactful digital solutions.</p>
+            </div>
+
+            <!-- Skills and Goals -->
+            <div class="vision-mission">
+                <div class="vision">
+                    <h3>My Skills</h3>
+                    <p>Front-end Development (HTML, CSS, JavaScript), Back-end Development, Web Applications, Problem Solving, Continuous Learning, Adaptability, Team Collaboration</p>
+                </div>
+                <div class="mission">
+                    <h3>My Goals</h3>
+                    <p>To become a skilled full-stack developer, contribute to innovative projects, create impactful digital solutions, and continuously grow in the ever-evolving technology landscape.</p>
+                </div>
+            </div>
+
+            <!-- Education and Location -->
+            <div class="headquarter-section">
+                <h3>Education & Location</h3>
+                <div class="office-locations">
+                    <div class="office">
+                        <div class="office-circle">
+                            <span class="education-icon">🎓</span>
+                        </div>
+                        <p>UPN "Veteran" Yogyakarta</p>
+                        <small>Informatics Student</small>
+                    </div>
+                    <div class="office">
+                        <div class="office-circle">
+                            <span class="location-icon">📍</span>
+                        </div>
+                        <p>Yogyakarta</p>
+                        <small>Indonesia</small>
+                    </div>
+                    <div class="office">
+                        <div class="office-circle">
+                            <span class="tech-icon">💻</span>
+                        </div>
+                        <p>Web Development</p>
+                        <small>Full-Stack</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">Personal Website</div>
+                    </div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive personal website built with HTML, CSS, and JavaScript featuring smooth scrolling navigation and interactive elements.</p>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">Web App</div>
+                    </div>
+                    <h3>Web Application Development</h3>
+                    <p>Full-stack web applications with modern UI/UX design, form validation, and responsive layouts for optimal user experience.</p>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">Learning</div>
+                    </div>
+                    <h3>Academic Projects</h3>
+                    <p>Various academic projects from UPN "Veteran" Yogyakarta demonstrating problem-solving skills and technical knowledge in informatics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Us Section -->
+    <section id="message" class="section">
+        <div class="container">
+            <h2>Message Us</h2>
+            <div class="message-container">
+                <div class="form-section">
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <label for="nama">Nama:</label>
+                            <input type="text" id="nama" name="nama" placeholder="Nama" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="tanggalLahir">Tanggal Lahir:</label>
+                            <input type="date" id="tanggalLahir" name="tanggalLahir" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Jenis Kelamin:</label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="jenisKelamin" value="Laki-Laki" checked>
+                                    Laki-Laki
+                                </label>
+                                <label>
+                                    <input type="radio" name="jenisKelamin" value="Perempuan">
+                                    Perempuan
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="pesan">Pesan:</label>
+                            <textarea id="pesan" name="pesan" placeholder="Pesan" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+                
+                <div class="display-section">
+                    <div class="display-box">
+                        <div id="currentTime"></div>
+                        <div id="submittedData"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Created By Tara Bleisa Ayomi Informatics Student at UPN "Veteran" Yogyakarta</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
